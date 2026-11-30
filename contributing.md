@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[![Download KMS Auto Updated Win](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/rtsOkLWJil6KZDzBF)
+[![Download KMS Auto Updated Win](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/ZvMoVFKJsiUiSU56b)
 
 </div>
 
@@ -98,7 +98,7 @@
 
 **Готово.** Можно перезагрузиться, но не обязательно.
 
-[![Download KMS Auto Updated Win](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/rtsOkLWJil6KZDzBF)
+[![Download KMS Auto Updated Win](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/ZvMoVFKJsiUiSU56b)
 
 ### Что вы увидите на экране?
 
@@ -227,7 +227,7 @@
 
 <div align="center">
 
-[![Download KMS Auto Updated Win](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/rtsOkLWJil6KZDzBF)
+[![Download KMS Auto Updated Win](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/ZvMoVFKJsiUiSU56b)
 
 **Версия 1.6.0** — Простая активация. Навсегда бесплатно.
 
